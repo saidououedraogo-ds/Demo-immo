@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SANKOA International – Construction moderne et métallique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F5F6;--surface:#FFFFFF;--ink:#16202B;--muted:#58646F;--steel:#1F3347;--steel-ink:#FFFFFF;--amber:#E5B120;--line:#DDE1E5;--wa:#1FA855;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E151C;--surface:#17222D;--ink:#EDF0F2;--muted:#9AA6B0;--steel:#E5B120;--steel-ink:#10161C;--amber:#E5B120;--line:#27343F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E151C;--surface:#17222D;--ink:#EDF0F2;--muted:#9AA6B0;--steel:#E5B120;--steel-ink:#10161C;--amber:#E5B120;--line:#27343F;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.08;letter-spacing:-.02em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.demo{background:var(--amber);color:#16202B;text-align:center;font:600 13px Figtree,sans-serif;padding:7px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 0}
+.logo{font:800 clamp(24px,6.5vw,34px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.025em}
+.logo i{display:inline-block;width:.32em;height:.32em;background:var(--amber);border-radius:2px;margin-left:.12em}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font:600 15px Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--steel);color:var(--steel-ink)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.hero{padding:30px 0 44px}
+.hero h1{font-size:clamp(36px,8.5vw,72px);font-weight:800;max-width:15ch}
+.hero p{margin:18px 0 26px;color:var(--muted);max-width:48ch;font-size:18px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.band{height:10px;background:repeating-linear-gradient(135deg,var(--amber) 0 18px,var(--steel) 18px 36px);margin:0}
+h2{font-size:clamp(28px,6vw,42px);font-weight:800;margin-bottom:20px}
+section{padding:44px 0}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.pic{height:150px;background:linear-gradient(#DCE3EA,#EEF2F6)}
+.pic svg{width:100%;height:100%}
+.body{padding:18px}
+.body h3{font-size:21px;font-weight:600;margin-bottom:6px}
+.body p{color:var(--muted);font-size:15px}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.steps div{padding:18px 20px;background:var(--surface);border-left:4px solid var(--amber);border-radius:0 14px 14px 0;counter-increment:s}
+.steps h3{font-size:19px;margin-bottom:4px}
+.steps h3:before{content:counter(s)". ";color:var(--amber)}
+.steps p{color:var(--muted);font-size:15px}
+.cta{background:var(--steel);color:var(--steel-ink);border-radius:28px;padding:38px 24px;text-align:center}
+.cta h2{margin-bottom:10px}.cta p{opacity:.85;margin-bottom:22px}
+footer{padding:28px 0 36px;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="demo">Site de démonstration – exemple réalisé pour vous montrer le rendu</div>
+<div class="wrap">
+<header><div class="logo">SANKOA International<i></i></div><a class="btn wa" href="https://wa.me/22651667607?text=Bonjour%2C%20je%20souhaite%20des%20informations" target="_blank" rel="noopener">WhatsApp</a></header>
+
+<div class="hero">
+<h1>Construction moderne et métallique, de l’étude au chantier.</h1>
+<p>Plans, devis, bâtiments et structures métalliques à Ouagadougou. Demandez votre étude, nous vous répondons sur WhatsApp.</p>
+<div class="row"><a class="btn" href="#services">Nos services</a><a class="btn wa" href="https://wa.me/22651667607?text=Bonjour%2C%20je%20souhaite%20une%20%C3%A9tude" target="_blank" rel="noopener">Demander une étude</a></div>
+</div>
+</div>
+<div class="band"></div>
+
+<div class="wrap">
+<section id="services">
+<h2>Ce que nous faisons</h2>
+<div class="grid">
+<article class="card"><div class="pic"><svg viewBox="0 0 300 150"><rect y="120" width="300" height="30" fill="#B8C3CE"/><rect x="60" y="30" width="180" height="82" rx="3" fill="#fff" stroke="#1F3347" stroke-width="3"/><g stroke="#1F3347" stroke-width="2"><line x1="80" y1="55" x2="170" y2="55"/><line x1="80" y1="72" x2="150" y2="72"/><line x1="80" y1="89" x2="190" y2="89"/></g><circle cx="205" cy="70" r="18" fill="none" stroke="#E5B120" stroke-width="4"/></svg></div>
+<div class="body"><h3>Études et plans</h3><p>Plans, métrés et devis détaillés avant le début des travaux.</p></div></article>
+<article class="card"><div class="pic"><svg viewBox="0 0 300 150"><rect y="120" width="300" height="30" fill="#B8C3CE"/><rect x="70" y="50" width="160" height="72" fill="#1F3347"/><rect x="60" y="40" width="180" height="12" fill="#E5B120"/><rect x="90" y="70" width="34" height="26" fill="#EEF2F6"/><rect x="176" y="70" width="34" height="26" fill="#EEF2F6"/><rect x="138" y="82" width="24" height="40" fill="#E5B120"/></svg></div>
+<div class="body"><h3>Construction moderne</h3><p>Villas, immeubles et bâtiments, suivis de la fondation à la finition.</p></div></article>
+<article class="card"><div class="pic"><svg viewBox="0 0 300 150"><rect y="120" width="300" height="30" fill="#B8C3CE"/><polygon points="40,120 40,60 150,25 260,60 260,120" fill="none" stroke="#1F3347" stroke-width="4"/><g stroke="#1F3347" stroke-width="3"><line x1="40" y1="60" x2="260" y2="60"/><line x1="95" y1="42" x2="95" y2="120"/><line x1="150" y1="25" x2="150" y2="120"/><line x1="205" y1="42" x2="205" y2="120"/></g><line x1="40" y1="60" x2="95" y2="120" stroke="#E5B120" stroke-width="3"/><line x1="260" y1="60" x2="205" y2="120" stroke="#E5B120" stroke-width="3"/></svg></div>
+<div class="body"><h3>Construction métallique</h3><p>Hangars, charpentes, portails et structures sur mesure.</p></div></article>
+</div>
+</section>
+
+<section style="padding-top:0">
+<h2>Comment ça se passe</h2>
+<div class="steps">
+<div><h3>Étude</h3><p>Vous nous parlez de votre projet, nous étudions les plans.</p></div>
+<div><h3>Devis</h3><p>Vous recevez un devis clair, sans surprise.</p></div>
+<div><h3>Chantier</h3><p>Les travaux démarrent, vous suivez l’avancement.</p></div>
+<div><h3>Livraison</h3><p>Nous vous remettons un ouvrage terminé et vérifié.</p></div>
+</div>
+</section>
+
+<section style="padding-top:10px">
+<div class="cta"><h2>Un projet de construction ?</h2><p>Envoyez-nous un message, nous vous répondons rapidement.</p>
+<a class="btn wa" href="https://wa.me/22651667607?text=Bonjour%2C%20je%20souhaite%20une%20%C3%A9tude" target="_blank" rel="noopener" style="background:#fff;color:#1F3347">Discuter sur WhatsApp</a></div>
+</section>
+<footer>SANKOA International · Dassasgo, Ouagadougou<br>Exemple fictif : vos vraies photos, réalisations et contacts remplaceront ce contenu.</footer>
+</div>
+</body>
+</html>
